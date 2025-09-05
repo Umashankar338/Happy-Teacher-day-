@@ -1,0 +1,269 @@
+/* Main Styling */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #0b0b0b 0%, #22201f 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+h1, h2, p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+body {
+    margin: 0;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #000000 0%, #22201f 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    padding-top: 40px; /* Adjust this value to be the height of the fixed header */
+}
+section {
+    padding-top: 50px; /* Adjust this value to match the height of your fixed header */
+}
+
+
+/* Navigation bar styles */
+nav {
+    background-color: #030303; /* Background color of the navbar */
+    padding: 10px 0;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+    position: relative; /* Positioning for pseudo-elements */
+}
+
+nav ul li a {
+    color: #fff; /* Text color */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold;
+    font-size: 18px; /* Font size */
+    padding: 20px; /* Padding around text */
+    display: block; /* Ensures padding works */
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease; /* Smooth transition */
+    position: relative; /* Positioning for pseudo-elements */
+}
+
+/* Hover and Focus effect */
+nav ul li a:hover,
+nav ul li a:focus {
+    color: #f5c242; /* Change text color on hover and focus */
+    background-color: #222; /* Change background color on hover and focus */
+    border-radius: 5px; /* Round the corners of the background color */
+    transform: scale(1.1); /* Slightly scale up the link */
+}
+
+/* Before pseudo-element */
+nav ul li a::before {
+    content: ''; /* Empty content */
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0; /* Align to the top */
+    width: 0;
+    height: 2px;
+    background-color: #c8c8c8; /* Color of the decorative line */
+    transition: width 0.3s ease; /* Smooth transition */
+}
+
+/* After pseudo-element */
+nav ul li a::after {
+    content: ''; /* Empty content */
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0; /* Align to the bottom */
+    width: 0;
+    height: 2px;
+    background-color: hsl(0, 0%, 100%); /* Color of the decorative line */
+    transition: width 0.2s ease; /* Smooth transition */
+}
+
+/* Hover and Focus effects for pseudo-elements */
+nav ul li a:hover::before,
+nav ul li a:hover::after,
+nav ul li a:focus::before,
+nav ul li a:focus::after {
+    width: 100%; /* Expand width of the line on hover and focus */
+}
+
+
+.birthday-message {
+    font-family: 'Playfair Display', serif;
+      
+
+    font-size: 4rem;
+    color: #bfbfbf;
+    text-align: center;
+    margin: 20px;
+}
+.birthday-message {
+    animation: fadeInDown 1s ease-in-out;
+}
+
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1000px;
+    margin: px;
+    width: 1000px;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    max-width: 3000px;
+    max-height: 800px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+    border-radius: 10px;
+}
+
+.card-container:hover .card {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-back {
+    background-color: #000;
+    transform: rotateY(180deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card-back-content {
+    color: #fff;
+    text-align: center;
+}
+
+.card-back-content h1 {
+    font-size: 2rem;
+    color: #f5c242;
+    margin-bottom: 20px;
+}
+
+.card-back-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.events-slider {
+    display: flex;
+    overflow-x: auto;
+    padding: 10px;
+    gap: 10px;
+}
+
+.event-box {
+    background-color: #444;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    min-width: 200px;
+    text-align: center;
+    border: 1px solid #888; /* Add a small border */
+}
+
+
+textarea {
+    width: 80%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#messages-display, #greetings-display {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #1e88e5;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #155a8a;
+}
+
+footer {
+    
+    text-align: center;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .birthday-message {
+        font-size: 2.5rem;
+    }
+
+    .card {
+        width: 500px;
+        height: 500px;;
+    }
+
+    .event-box {
+        min-width: 150px;
+    }
+}

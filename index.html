@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebrations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+
+        </nav>
+    </header>
+    
+    <section id="home">
+        <div class="container">
+            <h1 class="birthday-message">Happy Teachers' Day 🎓</h1>
+        </div>
+    </section>
+    
+    <section id="teacher">
+        <div class="card-container">
+            <div class="card">
+                <div class="card-front">
+                    <img src="full image.jpg">
+                </div>
+                <div class="card-back">
+                    <div class="card-back-content">
+                        <h1>Wishes for Teachers:</h1>
+                        <p>"Respected Teachers,
+
+On this special occasion of Teachers’ Day, I take this moment to express my heartfelt gratitude to all my teachers who have guided, inspired, and supported me at every step of my learning journey.
+
+Teachers are the true nation builders, shaping not just our knowledge but also our character and values. You are the reason we learn to dream, to think, to question, and to achieve.
+
+Your patience, dedication, and wisdom make a lasting difference in our lives. Whatever success I achieve in the future will always have your teachings as its foundation.
+
+Thank you for being more than educators you are mentors, role models, and lifelong inspirations.
+
+Happy Teachers’ Day! 🌹✨"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+        <div id="appreciation-wall" class="appreciation-wall">
+            <h2>Teacher Appreciation Box</h2>
+            <textarea id="appreciation-message" placeholder="Write your appreciation here"></textarea>
+            <button onclick="postMessage()">Post</button>
+            <div id="messages-display"></div>
+        </div>
+    </section>
+
+    <body>
+        <h2>Send a Greeting to Teachers</h2>
+    
+        <!-- Form to submit greeting to Google Forms -->
+        <form id="greetingForm" action="https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/formResponse" method="POST" target="hidden_iframe" onsubmit="return validateForm()">
+            <input type="text" id="user-greeting" name="entry.123456789" placeholder="Enter your greeting" required>
+            <button type="submit">Send</button>
+        </form>
+    
+        <!-- Success Message (Hidden by Default) -->
+        <p id="success-message" style="display:none;">Your greeting has been sent successfully!</p>
+    
+        <!-- Hidden iframe to prevent redirection -->
+        <iframe name="hidden_iframe" style="display:none;"></iframe>
+    
+        <!-- Link to external JavaScript file -->
+        <script src="script.js"></script>
+    </body>
+    <footer>
+        <p>&copy; 2025 Teachers' Day Celebration. All rights reserved By Shankar.</p>
+    </footer>
+    
